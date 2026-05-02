@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Syle CSS -->
+    <link rel="stylesheet" href="./assets/scss/style.css">
+</head>
+<body>
+    
+    <div class="wrapper">
+
+        <!-- Sidebar -->
+        <aside class="tz-sidebar">
+            <div class="tz-sidebar__logo">
+                <img src="./assets/images/logo.png" alt="">
+            </div>
+            <ul class="tz-sidebar__menu">
+                <li>
+                    <a href="#">
+                        <img src="./assets/images/nav-icon-1.svg" alt="">
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./assets/images/nav-icon-2.svg" alt="">
+                        <span>Transactions</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./assets/images/nav-icon-3.svg" alt="">
+                        <span>Market</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="active">
+                        <img src="./assets/images/nav-icon-4.svg" alt="">
+                        <span>Tax Reports</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <img src="./assets/images/nav-icon-5.svg" alt="">
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="search-form">
+                <img src="./assets/images/loop.svg" alt="" class="icon">
+                <input type="text" placeholder="Accounts" class="search-form__inp">
+                <button>
+                    <img src="./assets/images/plus-icon.svg" alt="">
+                </button>
+            </div>
+            <div class="tz-sidebar__account-list">
+                <a href="#" class="tz-sidebar__account">
+                    <span class="tz-sidebar__account-left">
+                        <img src="./assets/images/crypto-bitcoin.svg" alt="" class="main-img">
+                        <span class="tz-sidebar__account-text">
+                            <b>Bitcoin #1</b>
+                            <span>0.0006036 BTC</span>
+                        </span>
+                    </span>
+                    <span class="tz-sidebar__account-price">$46</span>
+                </a>
+                <a href="#" class="tz-sidebar__account">
+                    <span class="tz-sidebar__account-left">
+                        <img src="./assets/images/crypto-ethereum.svg" alt="" class="main-img">
+                        <span class="tz-sidebar__account-text">
+                            <b>Ethereum #1</b>
+                            <span>0.01528094... ETH</span>
+                        </span>
+                    </span>
+                    <span class="tz-sidebar__account-price">$36</span>
+                </a>
+                <a href="#" class="tz-sidebar__account">
+                    <span class="tz-sidebar__account-left">
+                        <img src="./assets/images/crypto-polygon.svg" alt="" class="main-img">
+                        <span class="tz-sidebar__account-text">
+                            <b>Polygon PoS #1</b>
+                            <span>0 POL</span>
+                        </span>
+                    </span>
+                    <span class="tz-sidebar__account-price">$0</span>
+                </a>
+                <a href="#" class="tz-sidebar__account">
+                    <span class="tz-sidebar__account-left">
+                        <img src="./assets/images/crypto-arbitrum.svg" alt="" class="main-img">
+                        <span class="tz-sidebar__account-text">
+                            <b>Arbitrum One #1</b>
+                            <span>0 ETH</span>
+                        </span>
+                    </span>
+                    <span class="tz-sidebar__account-price">$0</span>
+                </a>
+                <a href="#" class="tz-sidebar__account">
+                    <span class="tz-sidebar__account-left">
+                        <img src="./assets/images/crypto-base.svg" alt="" class="main-img">
+                        <span class="tz-sidebar__account-text">
+                            <b>Base #1</b>
+                            <span>0 ETH</span>
+                        </span>
+                    </span>
+                    <span class="tz-sidebar__account-price">$0</span>
+                </a>
+                <a href="#" class="tz-sidebar__account">
+                    <span class="tz-sidebar__account-left">
+                        <img src="./assets/images/crypto-oprimism.svg" alt="" class="main-img">
+                        <span class="tz-sidebar__account-text">
+                            <b>Oprimism #1</b>
+                            <span>0 ETH</span>
+                        </span>
+                    </span>
+                    <span class="tz-sidebar__account-price">$0</span>
+                </a>
+            </div>
+        </aside>
+        <!-- Sidebar end -->
+
+        <!-- Header -->
+        <header class="tz-header">
+            <h2>Tax Reports</h2>
+            <div class="tz-header__right">
+                <a href="#">
+                    <img src="./assets/images/bell.svg" alt="">
+                </a>
+                <a href="#" class="tz-btn">
+                    <img src="./assets/images/chevron-bottom.svg" alt="">
+                    <span>Receive</span>
+                </a>
+            </div>
+        </header>
+        <!-- Header end -->
+
+        <!-- Content -->
+        <div class="tz-content">
+
+            <!-- Report home -->
+            <section class="report-home">
+                <div class="report-home__head">
+                    <p>Review your capital gains, losses, and income.</p>
+                    <div class="report-home__head-right">
+                        <div class="form-select">
+                            <label for="">Method:</label>
+                            <select>
+                                <option value="FIFO" selected>FIFO</option>
+                                <option value="LIFO">LIFO</option>
+                                <option value="HIFO">HIFO</option>
+                            </select>
+                        </div>
+                        <div class="sort-btns">
+                            <button class="active">2026</button>
+                            <button>2025</button>
+                            <button>2024</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="report-home__list">
+                    <div class="report-home__card">
+                        <p>Capital Gains (ST)</p>
+                        <h3 class="text-green">+$1,240</h3>
+                        <p>From 48 transactions</p>
+                    </div>
+                    <div class="report-home__card">
+                        <p>Capital Gains (LT)</p>
+                        <h3 class="text-red">-$320</h3>
+                        <p>From 5 transactions</p>
+                    </div>
+                    <div class="report-home__card">
+                        <p>Other Income</p>
+                        <h3 class="text-green">+$482</h3>
+                        <p>Staking, Airdrops</p>
+                    </div>
+                    <div class="report-home__card">
+                        <p>Network fees</p>
+                        <h3 class="text-green">$84.20</h3>
+                        <p>Gas deducted</p>
+                    </div>
+                </div>
+            </section>
+            <!-- Report home end -->
+
+            <!-- Report gain -->
+            <section class="report-gain">
+                <h2 class="tz-title">Estimated Gains & Losses (2026)</h2>
+                <img src="./assets/images/report-chart.svg" alt="" class="report-gain__chart">
+                <div class="report-gain__content">
+                    <div class="report-gain__content-left">
+                        <img src="./assets/images/report-gain-icon.svg" alt="" class="main-img">
+                        <div class="report-gain__content-text">
+                            <h3>Generate 2026 Tax Form</h3>
+                            <p>Create a complete tax report for your exported transactions. Valid for Blockpit correctly formatted CSV.</p>
+                        </div>
+                    </div>
+                    <a href="#" class="tz-btn">
+                        <img src="./assets/images/download-icon.svg" alt="">
+                        <span>Generate Report</span>
+                    </a>
+                </div>
+            </section>
+            <!-- Report gain end -->
+
+            <!-- Report taxable -->
+            <section class="report-taxable">
+                <h2 class="tz-title">Taxable Events in 2024</h2>
+                <div class="report-taxable__table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Event</td>
+                                <td>Type</td>
+                                <td>Action</td>
+                                <td>Estimated Gain</td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="text-event">
+                                        <h3>Exchange</h3>
+                                        <p>Apr 12, 2026</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-type">
+                                        <span>Short-term</span>
+                                        <p>Fee: 0.0001 BTC</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-action">
+                                        <span class="text-red">0.05 BTC</span> 
+                                        → 
+                                        <span class="text-green">1.2 ETH</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <p class="text-gain">+$450.20</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="text-event">
+                                        <h3>Sell</h3>
+                                        <p>Mar 28, 2026</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-type">
+                                        <span>Short-term</span>
+                                        <p>Fee: 0.002 LTC</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-action">
+                                        <span>5.0 LTC</span> 
+                                        → 
+                                        <span class="text-green">$425.00</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <p class="text-gain">+$22.50</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="text-event">
+                                        <h3>Spend</h3>
+                                        <p>Feb 15, 2026</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-type">
+                                        <span>Long-term</span>
+                                        <p>Fee: 0.005 ETH</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-action">
+                                        <span>0.15 ETH</span> 
+                                        → 
+                                        <span class="text-green">Goods / Service</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <p class="text-gain text-red">-$12.00</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="text-event">
+                                        <h3>Exchange</h3>
+                                        <p>Jan 05, 2026</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-type">
+                                        <span>Short-term</span>
+                                        <p>Fee: 0.1 XRP</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-action">
+                                        <span class="text-red">1000 XRP</span> 
+                                        → 
+                                        <span class="text-green">0.015 BTC</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <p class="text-gain">+$140.00</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <!-- Report taxable end -->
+
+            <!-- Report generated -->
+            <section class="report-generated">
+                <h2 class="tz-title">Generated Reports</h2>
+                <div class="report-generated__table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Period</td>
+                                <td>Format</td>
+                                <td>Generated On</td>
+                                <td>Action</td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="text-period">
+                                        <h3>2025 Tax Period</h3>
+                                        <p>Complete Tax Package (.csv)</p>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="text-format">CSV</div>
+                                </td>
+                                <td>
+                                    <p class="text-date">Jan 28, 2026</p>
+                                </td>
+                                <td>
+                                    <a href="#" class="tz-btn">
+                                        <img src="./assets/images/download-icon.svg" alt="">
+                                        <span>Download</span>
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <!-- Report generated end -->
+
+        </div>
+        <!-- Content end -->
+
+    </div>
+
+    <!-- iMask JS -->
+    <script src="./assets/js/iMask.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- JS file -->
+    <script src="./assets/js/main.js"></script>
+
+</body>
+</html>

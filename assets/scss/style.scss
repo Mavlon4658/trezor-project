@@ -1,0 +1,73 @@
+@import './normalize',
+        './global';
+
+body {
+    background: #F3F5F8;
+    color: black;
+    font-weight: 500;
+    font-family: $font-inter;
+}
+
+button, input, textarea, li, div {
+    font-family: $font-inter;
+    font-weight: 500;
+}
+
+.tz-btn {
+    background: #5ad38e;
+    padding: 9px 19px 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: -0.01em;
+    color: #14231d;
+}
+
+.tz-title {
+    font-weight: 600;
+    font-size: 21px;
+    letter-spacing: -0.02em;
+    color: #141609;
+}
+
+.form-select {
+    position: relative;
+    z-index: 1;
+    background: #fff;
+    display: inline-flex;
+    border-radius: 10px;
+    overflow: hidden;
+
+    label {
+        position: absolute;
+        top: 9px;
+        left: 10px;
+        z-index: -1;
+        font-weight: 500;
+        font-size: 15px;
+        letter-spacing: -0.01em;
+        color: #59626d;
+    }
+
+    select {
+        font-weight: 600;
+        font-size: 15px;
+        letter-spacing: -0.01em;
+        color: #141609;
+        background: transparent;
+        appearance: none;
+        -moz-appearance: none;
+        -webkit-appearance: none;
+        -ms-appearance: none;
+        padding: 9px 26px 9px 73px;
+        background-image: url('../images/select-icon.svg');
+        background-repeat: no-repeat;
+        background-position: calc(100% - 10px) center;
+    }
+}
+
+@import './layouts/index';

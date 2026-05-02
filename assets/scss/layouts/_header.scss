@@ -1,0 +1,32 @@
+.tz-header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 3;
+    background: #f3f5f8;
+    border-bottom: 1px solid #edeff2;
+    width: calc(100% - 276px);
+    padding: 13px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h2 {
+        font-weight: 600;
+        font-size: 30px;
+        letter-spacing: -0.02em;
+        color: #141609;
+    }
+
+    &__right {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+
+        a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+}
